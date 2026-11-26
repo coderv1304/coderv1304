@@ -1,8 +1,7 @@
-<svg xmlns="http://w3.org" viewBox="0 0 900 220" width="100%" height="220">
-  <rect width="900" height="220" rx="12" fill="#0d1117" />
-  <rect x="1" y="1" width="898" height="218" rx="11" fill="none" stroke="#30363d" stroke-width="1.5" />
-  
-  <text x="50%" y="56%" text-anchor="middle" fill="#f0f6fc">
-    <tspan font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-weight="300" font-size="88" letter-spacing="6">VARUN.</tspan><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="400" font-size="94" letter-spacing="1">ops</tspan>
-  </text>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="900" height="220" viewBox="0 0 900 220" version="1.1" xmlns="http://w3.org">
+  <rect width="900" height="220" rx="12" fill="#0d1117"/>
+  <rect x="1" y="1" width="898" height="218" rx="11" fill="none" stroke="#30363d" stroke-width="1.5"/>
+  <text x="465" y="138" text-anchor="end" fill="#f0f6fc" font-family="Helvetica, Arial, sans-serif" font-weight="300" font-size="86" letter-spacing="6">VARUN.</text>
+  <text x="472" y="138" text-anchor="start" fill="#f0f6fc" font-family="Georgia, serif" font-style="italic" font-weight="400" font-size="92">ops</text>
 </svg>
