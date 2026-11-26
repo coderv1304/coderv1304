@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="./banner.svg" alt="VARUN.ops" width="100%" />
+</p>
+
+
 ### Varun Nair
 
 **Cloud Infrastructure, Linux Systems & DevSecOps**  
