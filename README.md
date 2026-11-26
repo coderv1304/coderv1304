@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./banner.svg" alt="VARUN.ops" width="100%" />
-</p>
+<img width="1800" height="440" alt="42f24fc6-e953-49aa-af3b-a73b25eb3799" src="https://github.com/user-attachments/assets/30addf47-9004-4da4-8141-835561f96794" />
 
 ### Varun Nair
 
